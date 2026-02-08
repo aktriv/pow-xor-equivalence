@@ -16,7 +16,7 @@ Determine the side of $X_n$.
 
 ## Solution
 
-I am in the process of working on a solution. [Here's what I've done so far](https://raw.githubusercontent.com/SnootierMoon/pow-xor-equivalence/doc/pow_xor_equivalence.pdf).
+I am in the process of working on a solution. [Here's what I've done so far](https://raw.githubusercontent.com/aktriv/pow-xor-equivalence/doc/pow_xor_equivalence.pdf).
 
 Update: I basically have a solution to this involving 2-adics. Rather than updating the doc, I added a script to enumerate solutions given inputs a, b, n.
 
